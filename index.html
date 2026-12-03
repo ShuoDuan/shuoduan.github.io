@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shuo Duan</title>
+<meta name="description" content="Shuo Duan, undergraduate in Statistics and Computing at the National University of Singapore, working on statistical machine learning.">
+<style>
+  :root { --text:#1f2328; --muted:#59636e; --rule:#d1d9e0; --link:#0b5cad; --bg:#ffffff; --tab:#f3f5f7; }
+  @media (prefers-color-scheme: dark) {
+    :root { --text:#e6edf3; --muted:#9198a1; --rule:#3d444d; --link:#6cb6ff; --bg:#0d1117; --tab:#161b22; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  header h1 { font-size: 28px; margin: 0 0 2px; letter-spacing: -0.01em; }
+  header .sub { color: var(--muted); margin: 0 0 20px; }
+  nav { display: flex; gap: 4px; border-bottom: 1px solid var(--rule); margin-bottom: 32px; flex-wrap: wrap; }
+  nav a { padding: 8px 14px; color: var(--muted); border-radius: 6px 6px 0 0; border: 1px solid transparent;
+          border-bottom: none; margin-bottom: -1px; }
+  nav a:hover { color: var(--text); text-decoration: none; background: var(--tab); }
+  nav a.active { color: var(--text); background: var(--bg); border-color: var(--rule); font-weight: 600; }
+
+  section[data-tab] { display: none; }
+  section[data-tab].shown { display: block; }
+
+  .intro { display: flex; gap: 28px; align-items: flex-start; }
+  .intro img { width: 160px; height: 160px; object-fit: cover; border-radius: 50%; flex-shrink: 0; }
+  .intro p { margin-top: 0; }
+  .contact { color: var(--muted); font-size: 15px; }
+  .contact span + span::before { content: "·"; margin: 0 10px; }
+
+  h2 { font-size: 14px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
+       border-bottom: 1px solid var(--rule); padding-bottom: 6px; margin: 36px 0 16px; }
+  section > h2:first-child { margin-top: 0; }
+  .item { margin: 0 0 24px; }
+  .item h3 { font-size: 16px; margin: 0; line-height: 1.4; }
+  .meta { color: var(--muted); font-size: 14px; margin: 3px 0 6px; }
+  .item p { margin: 0; }
+  .item p.authors { margin: 3px 0 0; font-size: 15px; }
+  .item p.links { margin-top: 6px; font-size: 15px; }
+  p.note { color: var(--muted); font-size: 13px; margin: -6px 0 18px; }
+  sup { font-size: 0.7em; line-height: 0; }
+  ul { padding-left: 20px; margin: 4px 0 0; }
+  li { margin: 0 0 6px; }
+  .plain { list-style: none; padding-left: 0; }
+  .plain li { margin-bottom: 10px; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 56px; }
+
+  @media (max-width: 560px) {
+    .intro { flex-direction: column; }
+    .intro img { width: 120px; height: 120px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Shuo Duan</h1>
+    <p class="sub">Undergraduate, Statistics and Computing · National University of Singapore</p>
+    <nav>
+      <a href="#about" data-for="about">About</a>
+      <a href="#research" data-for="research">Research</a>
+      <a href="#projects" data-for="projects">Projects</a>
+      <a href="#background" data-for="background">Background</a>
+    </nav>
+  </header>
+
+  <!-- ABOUT -->
+  <section data-tab="about">
+    <div class="intro">
+      <img src="photo.jpg" alt="Shuo Duan" onerror="this.remove()">
+      <div>
+        <p>I am a third-year undergraduate at the National University of Singapore, majoring in
+        Statistics (Data Science) with a second major in Computing (Sciences). My research interests
+        lie in statistical machine learning, with a focus on understanding how learning algorithms
+        behave, generalize, and perform under different conditions.</p>
+        <p>My research spans tabular foundation models and Bayesian computation, where I have
+        investigated the relationship between model architectures and data structures, as well as the
+        behaviour and efficiency of sampling algorithms. My work on clinical risk prediction has also
+        sparked my interest in trustworthy ML, especially generalization across populations and
+        robustness under distribution shifts.</p>
+        <p>I plan to pursue a PhD in statistical machine learning.</p>
+        <p class="contact">
+          <span>e1377027 [at] u.nus.edu</span>
+          <span><a href="https://github.com/ShuoDuan">GitHub</a></span>
+        </p>
+      </div>
+    </div>
+
+    <h2>Research interests</h2>
+    <ul>
+      <li>Statistical machine learning and generalization</li>
+      <li>Probabilistic learning and inference</li>
+      <li>Trustworthy ML and robustness under distribution shifts</li>
+    </ul>
+  </section>
+
+  <!-- RESEARCH -->
+  <section data-tab="research">
+    <h2>Research</h2>
+    <p class="note"><sup>*</sup> Equal contribution · <sup>†</sup> Equal supervision</p>
+
+    <div class="item">
+      <h3>Architecture Alignment With Sparse Priors in Tabular Foundation Models</h3>
+      <p class="authors">Tianqi Zhao<sup>*</sup>, Tianyi Zhuang<sup>*</sup>, <strong>Shuo Duan</strong><sup>*</sup>,
+      Guanyang Wang, Yan Shuo Tan<sup>†</sup>, Qiong Zhang<sup>†</sup></p>
+      <p class="meta">ICLR 2027 submission, under review</p>
+      <p>Investigating when attention architectures align with sparse feature structures in tabular
+      in-context learning, using controlled architecture comparisons, Bayesian analysis, and
+      feature-attention interventions.</p>
+      <p class="links"><a href="https://arxiv.org/abs/2609.36883">Paper</a> ·
+      <a href="https://github.com/Tianqi-Zhao/ArchitecturePriorTFMs">Code</a></p>
+    </div>
+
+    <div class="item">
+      <h3>Improving Posterior Sampling for Bayesian Additive Regression Trees</h3>
+      <p class="meta">Ongoing · Research led by Tianyi Zhuang · Supervised by Prof. Yan Shuo Tan (NUS)
+      &amp; Prof. Hai Dang Dau (NTU)</p>
+      <p>Investigating what makes posterior sampling difficult in Bayesian Additive Regression Trees, and
+      evaluating sampling strategies and diagnostics to improve mixing and computational efficiency.</p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section data-tab="projects">
+    <h2>Projects</h2>
+
+    <div class="item">
+      <h3>ForeSight: AI for clinical risk prediction</h3>
+      <p class="meta">Co-founder &amp; CTO · NimbusWay · 2026 – present</p>
+      <p>A health-management platform that combines tabular machine learning with established clinical
+      risk scores to predict disease risk, starting with type 2 diabetes, cardiovascular disease, chronic
+      kidney disease and gastric cancer. I work on prediction-model development, evaluation, and
+      integration with longitudinal health data. The project has motivated my interest in
+      generalization across patient populations, uncertainty quantification and reliable machine
+      learning in clinical settings.</p>
+    </div>
+
+    <div class="item">
+      <h3>When does Bayesian optimisation beat CMA-ES?</h3>
+      <p class="meta">Course project (DSA4212, optimisation) · 2026 · team of four</p>
+      <p>A study of budget, geometry and noise. I led the part on geometry: the coordinate-aligned
+      metric of an ARD kernel predicts that rotating an ill-conditioned objective should hurt
+      Gaussian-process BO but not CMA-ES, and a kernel swap confirmed it.</p>
+    </div>
+
+    <div class="item">
+      <h3>Credit risk analytics</h3>
+      <p class="meta">NUS FinTech Society · 2026</p>
+      <p>A leakage-safe default-prediction pipeline on about 358,000 loans, comparing gradient-boosted
+      trees with a tabular transformer and linking risk scores to approval decisions.</p>
+    </div>
+  </section>
+
+  <!-- BACKGROUND -->
+  <section data-tab="background">
+    <h2>Education</h2>
+    <div class="item">
+      <h3>National University of Singapore</h3>
+      <p class="meta">2024 – 2028 (expected)</p>
+      <p>B.Sc. (Hons), Statistics (Data Science Specialisation), Second Major in Computing</p>
+    </div>
+
+    <h2>Research positions</h2>
+    <ul class="plain">
+      <li><strong>Undergraduate Researcher</strong>, Department of Statistics and Data Science, NUS
+        <div class="meta">Feb 2026 – present · Supervised by Prof. Yan Shuo Tan</div></li>
+      <li><strong>Research Assistant</strong>, Multi-Sociocontextual Action &amp; Perception Lab, NUS
+        <div class="meta">Jun 2025 – May 2026 · behavioural data collection and quality checks for social-perception experiments</div></li>
+    </ul>
+
+    <h2>Leadership</h2>
+    <ul class="plain">
+      <li><strong>President and Machine Learning Co-Director</strong>, NUS FinTech Society
+        <div class="meta">2026 – 2027</div></li>
+    </ul>
+
+    <h2>Awards</h2>
+    <ul class="plain">
+      <li>Distinction Award, Euclid Mathematics Contest (University of Waterloo), 2023</li>
+      <li>Team Bronze Award, International Economics Olympiad, China National Selection Camp, 2023</li>
+    </ul>
+  </section>
+
+  <footer>Last updated December 2026.</footer>
+</main>
+
+<script>
+  // Hash-based tabs: #about (default), #research, #projects, #background
+  function showTab() {
+    var id = (location.hash || "#about").slice(1);
+    if (!document.querySelector('section[data-tab="' + id + '"]')) id = "about";
+    document.querySelectorAll("section[data-tab]").forEach(function (s) {
+      s.classList.toggle("shown", s.dataset.tab === id);
+    });
+    document.querySelectorAll("nav a[data-for]").forEach(function (a) {
+      a.classList.toggle("active", a.dataset.for === id);
+    });
+  }
+  window.addEventListener("hashchange", function () { showTab(); window.scrollTo(0, 0); });
+  showTab();
+</script>
+</body>
+</html>
